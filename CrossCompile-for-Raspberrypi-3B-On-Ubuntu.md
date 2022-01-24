@@ -6,4 +6,5 @@
 `sudo apt install binutils-arm-linux-gnueabih`
 
 3. cp test and libc++.so to raspberrypi and execute
+
 ![](https://vip2.loli.io/2022/01/24/gpd27ZWNSUXxtGk.png)
